@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AI Entrance Exam Coach – Mock Test Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <h1>AI-Powered Entrance Exam Coach</h1>
+        <p>
+          Analyze your mock test, discover weak areas, get targeted practice, and follow a
+          personalized 7-day revision plan.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Student Details</h2>
+        <div class="form-row">
+          <label for="studentName">Student Name</label>
+          <input id="studentName" type="text" value="Student 1" />
+        </div>
+        <div class="form-row">
+          <label for="examType">Exam Type</label>
+          <input id="examType" type="text" value="Entrance Mock Test" />
+        </div>
+        <div class="form-row">
+          <label for="dailyHours">Study Hours / Day</label>
+          <input id="dailyHours" type="number" min="1" max="10" step="0.5" value="3" />
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Topic-wise Performance Input</h2>
+        <p class="hint">
+          Edit the table or paste your own JSON below, then click <strong>Analyze Mock Test</strong>.
+        </p>
+
+        <div class="table-wrapper">
+          <table id="topicsTable">
+            <thead>
+              <tr>
+                <th>Topic</th>
+                <th>Correct</th>
+                <th>Incorrect</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="topicsTableBody">
+              <!-- Rows filled by script.js -->
+            </tbody>
+          </table>
+        </div>
+        <button id="addRowBtn" class="btn secondary">+ Add Topic</button>
+
+        <details class="json-input">
+          <summary>Or use JSON input (advanced)</summary>
+          <textarea id="jsonInput" rows="8"></textarea>
+          <button id="loadJsonBtn" class="btn secondary">Load from JSON</button>
+        </details>
+
+        <button id="analyzeBtn" class="btn primary">Analyze Mock Test</button>
+        <p id="errorMsg" class="error-msg"></p>
+      </section>
+
+      <section class="card">
+        <h2>Student Performance Summary</h2>
+        <div id="performanceSummary"></div>
+      </section>
+
+      <section class="card">
+        <h2>Topic-wise Accuracy Analysis</h2>
+        <div id="topicAccuracy"></div>
+      </section>
+
+      <section class="card">
+        <h2>Marks Lost Breakdown</h2>
+        <div id="marksLost"></div>
+      </section>
+
+      <section class="card">
+        <h2>Ranked Weak Topics</h2>
+        <div id="weakTopics"></div>
+      </section>
+
+      <section class="card">
+        <h2>Concept Explanations, Practice Questions, Recommended Resources</h2>
+        <div id="conceptsSection"></div>
+      </section>
+
+      <section class="card">
+        <h2>Personalized 7-Day Revision Plan</h2>
+        <div id="revisionPlan"></div>
+      </section>
+
+      <section class="card motivation">
+        <h2>Motivation Corner</h2>
+        <p id="motivationText">
+          “Every mock test is a rehearsal for your success, not a verdict on your ability.
+          Learn from today’s mistakes so that tomorrow they become your biggest advantages.”
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>AI Entrance Exam Coach &middot; Mock Test Analytics Dashboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
